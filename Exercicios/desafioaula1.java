@@ -1,4 +1,4 @@
-public class desafioaula1 {
+public class DesafioAula1 {
     public static void main(String[] args) {
         System.out.println("Nome:");
         System.out.println("Cidade:");
