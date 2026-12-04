@@ -1,0 +1,147 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Current File",
+            "request": "launch",
+            "mainClass": "${file}"
+        },
+        {
+            "type": "java",
+            "name": "DesafioAula1",
+            "request": "launch",
+            "mainClass": "DesafioAula1",
+            "projectName": "UC12_5af40aac"
+        },
+        {
+            "type": "java",
+            "name": "DesafioAula2Ativ7Obj1",
+            "request": "launch",
+            "mainClass": "DesafioAula2Ativ7Obj1",
+            "projectName": "UC12_5af40aac"
+        },
+        {
+            "type": "java",
+            "name": "DesafioAula2Ativ7Obj2",
+            "request": "launch",
+            "mainClass": "DesafioAula2Ativ7Obj2",
+            "projectName": "UC12_5af40aac"
+        },
+        {
+            "type": "java",
+            "name": "DesafioAula2Ativ8",
+            "request": "launch",
+            "mainClass": "DesafioAula2Ativ8",
+            "projectName": "UC12_5af40aac"
+        },
+        {
+            "type": "java",
+            "name": "DesafioAula3Ativ8Obj1",
+            "request": "launch",
+            "mainClass": "DesafioAula3Ativ8Obj1",
+            "projectName": "UC12_5af40aac"
+        },
+        {
+            "type": "java",
+            "name": "DesafioAula3Ativ8Obj2",
+            "request": "launch",
+            "mainClass": "DesafioAula3Ativ8Obj2",
+            "projectName": "UC12_5af40aac"
+        },
+        {
+            "type": "java",
+            "name": "DesafioAula3Ativ8Obj3",
+            "request": "launch",
+            "mainClass": "DesafioAula3Ativ8Obj3",
+            "projectName": "UC12_5af40aac"
+        },
+        {
+            "type": "java",
+            "name": "DesafioAula4Ativ8Obj1",
+            "request": "launch",
+            "mainClass": "DesafioAula4Ativ8Obj1",
+            "projectName": "UC12_5af40aac"
+        },
+        {
+            "type": "java",
+            "name": "DesafioAula4Ativ8Obj2",
+            "request": "launch",
+            "mainClass": "DesafioAula4Ativ8Obj2",
+            "projectName": "UC12_5af40aac"
+        },
+        {
+            "type": "java",
+            "name": "DesafioAula4Ativ8Obj3",
+            "request": "launch",
+            "mainClass": "DesafioAula4Ativ8Obj3",
+            "projectName": "UC12_5af40aac"
+        },
+        {
+            "type": "java",
+            "name": "DesafioAula5Ativ8Obj1",
+            "request": "launch",
+            "mainClass": "DesafioAula5Ativ8Obj1",
+            "projectName": "UC12_5af40aac"
+        },
+        {
+            "type": "java",
+            "name": "DesafioAula5Ativ8Obj2",
+            "request": "launch",
+            "mainClass": "DesafioAula5Ativ8Obj2",
+            "projectName": "UC12_5af40aac"
+        },
+        {
+            "type": "java",
+            "name": "DesafioAula5Ativ8Obj3",
+            "request": "launch",
+            "mainClass": "DesafioAula5Ativ8Obj3",
+            "projectName": "UC12_5af40aac"
+        },
+        {
+            "type": "java",
+            "name": "DesafioAula5Ativ9",
+            "request": "launch",
+            "mainClass": "DesafioAula5Ativ9",
+            "projectName": "UC12_5af40aac"
+        },
+        {
+            "type": "java",
+            "name": "DesafioAula6Ativ8Obj1",
+            "request": "launch",
+            "mainClass": "DesafioAula6Ativ8Obj1",
+            "projectName": "UC12_5af40aac"
+        },
+        {
+            "type": "java",
+            "name": "DesafioAula6Ativ8Obj2",
+            "request": "launch",
+            "mainClass": "DesafioAula6Ativ8Obj2",
+            "projectName": "UC12_5af40aac"
+        },
+        {
+            "type": "java",
+            "name": "DesafioAula6Ativ8Obj3",
+            "request": "launch",
+            "mainClass": "DesafioAula6Ativ8Obj3",
+            "projectName": "UC12_5af40aac"
+        },
+        {
+            "type": "java",
+            "name": "DesafioAula6Ativ9",
+            "request": "launch",
+            "mainClass": "DesafioAula6Ativ9",
+            "projectName": "UC12_5af40aac"
+        },
+        {
+            "type": "java",
+            "name": "Main",
+            "request": "launch",
+            "mainClass": "Main",
+            "projectName": "UC12_5af40aac"
+        }
+    ]
+}
