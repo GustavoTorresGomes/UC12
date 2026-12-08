@@ -6,6 +6,13 @@
     "configurations": [
         {
             "type": "java",
+            "name": "teste",
+            "request": "launch",
+            "mainClass": "teste",
+            "projectName": "UC12_5af40aac"
+        },
+        {
+            "type": "java",
             "name": "Ativ9Obj1",
             "request": "launch",
             "mainClass": "Ativ9Obj1",
